@@ -2541,7 +2541,7 @@ h1 {
 .filter-section {
     padding: 20px 0;
     display: flex;
-    /* flex-wrap: wrap; */
+    flex-wrap: wrap;
     justify-content: center;
     gap: 12px;
     margin-bottom: 40px;
